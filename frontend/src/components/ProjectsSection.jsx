@@ -64,7 +64,7 @@ const projects = [
     highlights: ["Spam Detection", "NLP Processing", "Automated Categorization"]
   },
   {
-  id: 4,
+  id: 5,
   title: "RepoLens-AI",
   category: "AI / Developer Tools",
   description:
@@ -78,6 +78,21 @@ const projects = [
   accentColor: "from-amber-500 to-orange-600",
   status: "Development",
   highlights: ["Hybrid Vector + Graph Retrieval","AI Codebase Intelligence","Architecture & Dependency Analysis","Source-Level Code Citations"]
+  },
+  {
+    id: 6,
+    title: "Traffic Flow Classification",
+    category: "Machine Learning",
+    description: "A full-stack application that classifies network-flow records using 1D convolutional neural networks, with an interactive 5G topology and a React interface for single-record and batch inference.",
+    image: `${import.meta.env.BASE_URL}projects/traffic-flow-classification.png`,
+    tags: ["React", "TypeScript", "FastAPI", "Python", "PyTorch", "Scikit-learn"],
+    demoUrl: "https://github.com/mrsingh1072/Traffic-Flow-Classification#getting-started",
+    demoLabel: "Setup Guide",
+    githubUrl: "https://github.com/mrsingh1072/Traffic-Flow-Classification",
+    featured: true,
+    accentColor: "from-orange-500 to-rose-600",
+    status: "Source Available",
+    highlights: ["CNN-Based Traffic Classification", "Five Dataset Configurations", "Single & Batch Inference", "Interactive 5G Topology"]
   }
 ];
 
@@ -282,14 +297,15 @@ export const ProjectsSection = () => {
                       animate={{ opacity: hoveredProject === project.id ? 1 : 0 }}
                     >
                       {/* Video Play Button */}
-                      <motion.button
+                      {project.video && project.video !== "#" && <motion.button
                         onClick={() => handleVideoPlay(project)}
+                        aria-label={`Watch ${project.title} demo`}
                         whileHover={{ scale: 1.1 }}
                         whileTap={{ scale: 0.9 }}
                         className="p-3 rounded-full backdrop-blur-sm border bg-white/20 text-white border-white/30 hover:bg-white/30 transition-all duration-300"
                       >
                         <Play size={20} />
-                      </motion.button>
+                      </motion.button>}
                       
                       {/* Code Button */}
                       <motion.a
@@ -369,7 +385,7 @@ export const ProjectsSection = () => {
                         onClick={(e) => project.demoUrl === "#" && e.preventDefault()}
                       >
                         <Eye size={16} />
-                        {project.demoUrl === "#" ? "Coming Soon" : "Live Demo"}
+                        {project.demoLabel || (project.demoUrl === "#" ? "Coming Soon" : "Live Demo")}
                       </motion.a>
                       
                       <motion.a
