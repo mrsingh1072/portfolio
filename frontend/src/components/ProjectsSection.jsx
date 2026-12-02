@@ -93,6 +93,20 @@ const projects = [
     accentColor: "from-orange-500 to-rose-600",
     status: "Source Available",
     highlights: ["CNN-Based Traffic Classification", "Five Dataset Configurations", "Single & Batch Inference", "Interactive 5G Topology"]
+  },
+  {
+    id: 7,
+    title: "Property Search Hub",
+    category: "PropTech / AI",
+    description: "ApnaGhar is an AI-powered property discovery and broker CRM platform for Patna. Buyers search homes in natural language, save favourites, and request site visits, while brokers manage listings, leads, and offers.",
+    image: `${import.meta.env.BASE_URL}projects/property-search-hub.jpg`,
+    tags: ["Python", "FastAPI", "Supabase", "PostgreSQL", "pgvector", "FastEmbed", "JavaScript"],
+    demoUrl: "https://property-search-hub.onrender.com/",
+    githubUrl: "https://github.com/mrsingh1072/property-search-hub",
+    featured: true,
+    accentColor: "from-emerald-500 to-green-700",
+    status: "Live",
+    highlights: ["Natural-Language Property Search", "Hybrid Retrieval & Ranking", "Broker CRM & Lead Management", "Saved Homes & Site Visits"]
   }
 ];
 
@@ -104,7 +118,8 @@ const categoryColors = {
   "Computer Vision": "from-violet-500/20 to-purple-600/20 text-violet-600 border-violet-500/30",
   "Healthcare": "from-blue-500/20 to-cyan-600/20 text-blue-600 border-blue-500/30",
   "Logistics": "from-blue-500/20 to-cyan-600/20 text-blue-600 border-blue-500/30",
-  "Machine Learning": "from-amber-500/20 to-orange-600/20 text-amber-600 border-amber-500/30"
+  "Machine Learning": "from-amber-500/20 to-orange-600/20 text-amber-600 border-amber-500/30",
+  "PropTech / AI": "from-emerald-500/20 to-green-700/20 text-emerald-600 border-emerald-500/30"
 };
 
 export const ProjectsSection = () => {
