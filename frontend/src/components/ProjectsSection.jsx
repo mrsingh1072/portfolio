@@ -34,36 +34,6 @@ const projects = [
     highlights: ["Fleet Tracking", "Route Optimization", "Dashboard Analytics"]
   },
   {
-    id: 3,
-    title: "Brain Age Detection",
-    category: "Artificial Intelligence",
-    description: "An AI-powered application utilizing deep learning to estimate brain age from MRI scans, assisting in neurological assessments.",
-    image: `${import.meta.env.BASE_URL}projects/brain-age-detection.jpg`,
-    video: "#",
-    tags: ["Python", "TensorFlow", "Deep Learning", "Medical AI"],
-    demoUrl: "https://brain-age-detection.vercel.app/",
-    githubUrl: "https://github.com/mrsingh1072/brain-age-detection",
-    featured: true,
-    accentColor: "from-purple-500 to-indigo-600",
-    status: "Live",
-    highlights: ["Deep Learning Models", "MRI Analysis", "High Accuracy"]
-  },
-  {
-    id: 4,
-    title: "Email Classifier",
-    category: "Machine Learning",
-    description: "An intelligent email classification system capable of filtering spam and categorizing incoming messages using NLP techniques.",
-    image: `${import.meta.env.BASE_URL}projects/email-classifier.jpg`,
-    video: "#",
-    tags: ["Python", "Scikit-learn", "NLP", "Pandas"],
-    demoUrl: "#",
-    githubUrl: "https://github.com/mrsingh1072/email_classifier",
-    featured: true,
-    accentColor: "from-amber-500 to-orange-600",
-    status: "Development",
-    highlights: ["Spam Detection", "NLP Processing", "Automated Categorization"]
-  },
-  {
   id: 5,
   title: "RepoLens-AI",
   category: "AI / Developer Tools",
@@ -78,6 +48,35 @@ const projects = [
   accentColor: "from-amber-500 to-orange-600",
   status: "Development",
   highlights: ["Hybrid Vector + Graph Retrieval","AI Codebase Intelligence","Architecture & Dependency Analysis","Source-Level Code Citations"]
+  },
+  {
+    id: 7,
+    title: "Property Search Hub",
+    category: "PropTech / AI",
+    description: "ApnaGhar is an AI-powered property discovery and broker CRM platform for Patna. Buyers search homes in natural language, save favourites, and request site visits, while brokers manage listings, leads, and offers.",
+    image: `${import.meta.env.BASE_URL}projects/property-search-hub.jpg`,
+    tags: ["Python", "FastAPI", "Supabase", "PostgreSQL", "pgvector", "FastEmbed", "JavaScript"],
+    demoUrl: "https://property-search-hub.onrender.com/",
+    githubUrl: "https://github.com/mrsingh1072/property-search-hub",
+    featured: true,
+    accentColor: "from-emerald-500 to-green-700",
+    status: "Live",
+    highlights: ["Natural-Language Property Search", "Hybrid Retrieval & Ranking", "Broker CRM & Lead Management", "Saved Homes & Site Visits"]
+  },
+  {
+    id: 3,
+    title: "Brain Age Detection",
+    category: "Artificial Intelligence",
+    description: "An AI-powered application utilizing deep learning to estimate brain age from MRI scans, assisting in neurological assessments.",
+    image: `${import.meta.env.BASE_URL}projects/brain-age-detection.jpg`,
+    video: "#",
+    tags: ["Python", "TensorFlow", "Deep Learning", "Medical AI"],
+    demoUrl: "https://brain-age-detection.vercel.app/",
+    githubUrl: "https://github.com/mrsingh1072/brain-age-detection",
+    featured: true,
+    accentColor: "from-purple-500 to-indigo-600",
+    status: "Live",
+    highlights: ["Deep Learning Models", "MRI Analysis", "High Accuracy"]
   },
   {
     id: 6,
@@ -95,18 +94,19 @@ const projects = [
     highlights: ["CNN-Based Traffic Classification", "Five Dataset Configurations", "Single & Batch Inference", "Interactive 5G Topology"]
   },
   {
-    id: 7,
-    title: "Property Search Hub",
-    category: "PropTech / AI",
-    description: "ApnaGhar is an AI-powered property discovery and broker CRM platform for Patna. Buyers search homes in natural language, save favourites, and request site visits, while brokers manage listings, leads, and offers.",
-    image: `${import.meta.env.BASE_URL}projects/property-search-hub.jpg`,
-    tags: ["Python", "FastAPI", "Supabase", "PostgreSQL", "pgvector", "FastEmbed", "JavaScript"],
-    demoUrl: "https://property-search-hub.onrender.com/",
-    githubUrl: "https://github.com/mrsingh1072/property-search-hub",
+    id: 4,
+    title: "Email Classifier",
+    category: "Machine Learning",
+    description: "An intelligent email classification system capable of filtering spam and categorizing incoming messages using NLP techniques.",
+    image: `${import.meta.env.BASE_URL}projects/email-classifier.jpg`,
+    video: "#",
+    tags: ["Python", "Scikit-learn", "NLP", "Pandas"],
+    demoUrl: "#",
+    githubUrl: "https://github.com/mrsingh1072/email_classifier",
     featured: true,
-    accentColor: "from-emerald-500 to-green-700",
-    status: "Live",
-    highlights: ["Natural-Language Property Search", "Hybrid Retrieval & Ranking", "Broker CRM & Lead Management", "Saved Homes & Site Visits"]
+    accentColor: "from-amber-500 to-orange-600",
+    status: "Development",
+    highlights: ["Spam Detection", "NLP Processing", "Automated Categorization"]
   }
 ];
 
