@@ -18,6 +18,14 @@ export const ExperienceSection = () => {
       duration: "Sep 2025 – Oct 2025",
       description: "Built deep learning data processing and model evaluation workflows in Python and PyTorch for multi-frame image restoration, achieving 38.12 dB PSNR at 1.84s per image. Managed hyperspectral data preprocessing, tensor normalization, and benchmark tracking using Git/GitHub and Linux CLI, evaluating reconstruction errors against baselines.",
       skills: ["Python", "PyTorch", "Hyperspectral Imaging", "Git/GitHub", "Linux CLI"]
+    },
+    {
+      id: 3,
+      role: "Software Engineer Intern",
+      company: "Trinwo Solutions",
+      duration: "Jun 2025 – Jul 2025",
+      description: "Developed backend request handlers and database services using PHP, MySQL, and JavaScript, implementing server-side session management and client validation. Designed relational database schemas in MySQL, indexing key fields to improve query retrieval times by 60%, and integrated REST APIs via asynchronous AJAX requests.",
+      skills: ["PHP", "MySQL", "JavaScript", "REST APIs", "AJAX"]
     }
   ];
 
