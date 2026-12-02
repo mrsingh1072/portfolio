@@ -10,6 +10,14 @@ export const ExperienceSection = () => {
       duration: "Present",
       description: "Pursuing a comprehensive curriculum with a strong focus on Software Development, Backend Systems, and Artificial Intelligence. Actively engaged in building scalable Full Stack Applications and innovative AI solutions.",
       skills: ["Software Development", "AI Projects", "Backend Development", "Full Stack Applications"]
+    },
+    {
+      id: 2,
+      role: "Research Intern – HyperQUEEN-MF",
+      company: "SRM University-AP",
+      duration: "Sep 2025 – Oct 2025",
+      description: "Built deep learning data processing and model evaluation workflows in Python and PyTorch for multi-frame image restoration, achieving 38.12 dB PSNR at 1.84s per image. Managed hyperspectral data preprocessing, tensor normalization, and benchmark tracking using Git/GitHub and Linux CLI, evaluating reconstruction errors against baselines.",
+      skills: ["Python", "PyTorch", "Hyperspectral Imaging", "Git/GitHub", "Linux CLI"]
     }
   ];
 
@@ -53,7 +61,7 @@ export const ExperienceSection = () => {
             Education & Experience
           </h2>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-            My academic background and the key areas I've focused on during my journey.
+            My academic background, internships, and the key areas I've focused on during my journey.
           </p>
         </motion.div>
 
